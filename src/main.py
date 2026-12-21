@@ -1,10 +1,13 @@
 import sys
+import matplotlib.pyplot as plt
+from matplotlib.pyplot import hist, plot
 import scipy
 import numpy as np
 import matplotlib
 import pandas
 import sklearn
 import csv
+from pandas.plotting import scatter_matrix
 
 print('Python: {}'.format(sys.version))
 print('Scipy: {}'.format(scipy.__version__))
@@ -53,3 +56,10 @@ print(correlation)
 # )
 
 # print(numpy_data)
+
+# # Create histogram, and scatter plot matrix.
+hist(data)
+scatter_matrix(data)
+box_plot = data.plot.box()
+
+plt.show()
